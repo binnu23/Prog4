@@ -56,7 +56,7 @@ if df.isnull().values.any():
 
 #Check for infinite values
 if not np.isfinite(df.to_numpy()).all():
-    raise ValueaError("Infinite values detected in the dataset!")
+    raise ValueError("Infinite values detected in the dataset!")
 
 print("Data validation successful!")
 print("All columns contain valid numerical data.")
