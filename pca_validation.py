@@ -99,7 +99,7 @@ print("\nExplained Variance Ratio:")
 print(pca.explained_variance_ratio_)
 
 print("\nCumulative Explained Variance:")
-print(np.sum(pca.explained_variance_ratio__))
+print(np.sum(pca.explained_variance_ratio_))
 
 print("\n Variance Preserved:{:.2f}%".format(
     np.sum(pca.explained_variance_ratio_)*100
